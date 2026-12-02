@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/puebla/puebla/acts",
+ "path": "mexico/puebla/puebla/acts",
+ "acts": 2,
+ "future_branch": "futuro",
+ "publisher": "H. Ayuntamiento del Municipio de Puebla",
+ "name": "Puebla (city)",
+ "code": "MX-PUE-PUEBLA",
+ "language": "es",
+ "coverage": "2 acts, 2 dated versions from 2021-12-07 to 2024-09-04; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2021-12-07",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: H. Ayuntamiento del Municipio de Puebla.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
